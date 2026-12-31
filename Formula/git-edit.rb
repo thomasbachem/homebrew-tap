@@ -1,8 +1,8 @@
 class GitEdit < Formula
   desc "Fast, efficient, and safe Git history rewrites for AI agents"
   homepage "https://github.com/thomasbachem/git-edit"
-  url "https://github.com/thomasbachem/git-edit/archive/refs/tags/v1.13.0.tar.gz"
-  sha256 "cb4fdd5b6a97d87f5e7798f159e6f850f340fc5267ab7243bcc1955f1230ea18"
+  url "https://github.com/thomasbachem/git-edit/archive/refs/tags/v1.14.0.tar.gz"
+  sha256 "cd1fdf8c813dcb37054d87937060ef8a2a3bd277291e1837f3c67c6628af4f9c"
   license "MIT"
   head "https://github.com/thomasbachem/git-edit.git", branch: "main"
 
